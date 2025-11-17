@@ -1,0 +1,353 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.contenedor-header {
+  align-items: center;
+  background-color: #222222;
+  color: #f3f3f3;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 30px 35px;
+}
+
+.contenedor-header h1 span {
+  color: #d01418;
+  font-weight: 400;
+}
+
+.joystick {
+  height: 40px;
+  width: auto;
+}
+
+.logo-y-titulo {
+  display: flex;
+  gap: 20px;
+}
+
+.contenedor-header .menu-ham {
+  display: none;
+}
+
+.contenedor-secciones {
+  display: flex;
+  gap: 46px;
+}
+
+.contenedor-secciones i {
+  color: #d01418;
+  padding-right: 35px;
+}
+
+.lista-secciones {
+  display: flex;
+  gap: 8px;
+  list-style-type: none;
+}
+
+.lista-secciones a {
+  color: #f3f3f3;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.descuentos {
+  align-items: center;
+  background-image: url(../img/img-fondo.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 30px;
+  height: 512px;
+  justify-content: center;
+}
+
+.descuentos h2 {
+  color: white;
+  font-size: 35px;
+  padding-left: 39px;
+  padding-right: 39px;
+  text-align: center;
+}
+
+.descuentos h2 span {
+  color: #d01418;
+}
+
+.descuentos a {
+  align-items: center;
+  background-color: #d01418;
+  border-radius: 5px;
+  color: #f3f3f3;
+  display: flex;
+  height: 50px;
+  justify-content: center;
+  text-decoration: none;
+  width: 150px;
+}
+
+.productos-destacados {
+  align-items: center;
+  background-color: #f3f3f3;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 40px;
+  padding-bottom: 85px;
+}
+
+.productos-destacados ul {
+  list-style-type: none;
+}
+
+.productos-destacados h3 {
+  font-size: 35px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.contenedor-juegos {
+  display: grid;
+  grid-gap: 30px;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.contenedor-juegos article {
+  background-color: white;
+  padding-bottom: 21px;
+}
+
+.contenedor-juegos ul {
+  list-style-type: none;
+}
+
+.contenedor-juegos img {
+  padding: 30px 68px;
+}
+
+.contenedor-juegos h4 {
+  font-size: 25px;
+  font-weight: 400;
+  padding-top: 21px;
+  padding-left: 20px;
+}
+
+.cuotas {
+  font-size: 15px;
+  padding-left: 20px;
+}
+
+.envio {
+  color: #619d00;
+  font-size: 13px;
+  padding-left: 20px;
+}
+
+.contenedor-pe {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 80px;
+}
+
+.productos-estrellas {
+  background-color: #f3f3f3;
+  padding-bottom: 85px;
+}
+
+.productos-estrellas h3 {
+  font-size: 30px;
+  font-weight: 400;
+  padding-bottom: 20px;
+  text-align: center;
+}
+
+.contenedor-sillas-gamer {
+  align-items: center;
+  background-image: url(../img/banner-sillas-gamer.svg);
+  background-size: cover;
+  border-radius: 5px;
+  display: flex;
+  height: 135px;
+  justify-content: end;
+  width: 360px;
+}
+
+.contenedor-computadoras {
+  align-items: center;
+  background-image: url(../img/banner-computadoras.svg);
+  background-size: cover;
+  border-radius: 5px;
+  display: flex;
+  height: 135px;
+  justify-content: end;
+  width: 360px;
+}
+
+.contenedor-pe h4 {
+  color: #f3f3f3;
+  font-size: 25px;
+  font-weight: 400;
+  padding-right: 10px;
+}
+
+.contenedor-footer {
+  align-items: center;
+  background-color: #222222;
+  color: #f3f3f3;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  height: 216px;
+  padding: 68px 75px 67px;
+}
+
+.contenedor-footer h1 span {
+  color: #d01418;
+  font-weight: 400;
+}
+
+.contenedor-footer .contenedor-redes {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contenedor-footer .contenedor-redes h4 {
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.lista-redes {
+  display: flex;
+  gap: 41px;
+  list-style-type: none;
+}
+
+.lista-redes .x i {
+  font-size: 32px;
+}
+
+.lista-redes .facebook i {
+  color: #1476d0;
+  font-size: 32px;
+}
+
+.lista-redes .instagram i {
+  color: #ce0cff;
+  font-size: 32px;
+}
+
+.derechos {
+  background-color: #c4c4c4;
+  text-align: center;
+  padding-bottom: 6px;
+  padding-top: 7px;
+}
+
+@media (max-width: 900px) {
+  .contenedor-juegos {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+      "juego1 juego2"
+      "juego3 juego3";
+  }
+
+  .detroit {
+    grid-area: juego1;
+  }
+
+  .fifa {
+    grid-area: juego2;
+  }
+
+  .mk {
+    grid-area: juego3;
+    justify-self: center;
+    list-style-type: none;
+  }
+}
+
+@media (max-width: 870px) {
+  .contenedor-pe {
+    gap: 24px;
+  }
+}
+
+@media (max-width: 705px) {
+  .contenedor-secciones {
+    display: none;
+  }
+
+  .contenedor-secciones > a {
+    display: none;
+  }
+
+  .contenedor-header .menu-ham {
+    color: white;
+    display: block;
+    font-size: 25px;
+    margin-left: auto;
+  }
+  .contenedor-footer {
+    gap: 50px;
+  }
+}
+
+@media (max-width: 619px) {
+  .contenedor-footer {
+    gap: 31px;
+    justify-content: center;
+    padding: 20px 116px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .contenedor-juegos {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 450px) {
+  .contenedor-sillas-gamer {
+    width: 80vw;
+  }
+
+  .contenedor-computadoras {
+    width: 80vw;
+  }
+}
+
+@media (max-width: 345px) {
+  .contenedor-header {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .contenedor-header .logo-y-titulo {
+    gap: 5px;
+  }
+
+  .contenedor-header h1 {
+    padding-bottom: 30px;
+  }
+
+  .contenedor-header .menu-ham {
+    margin-left: 0;
+  }
+}
